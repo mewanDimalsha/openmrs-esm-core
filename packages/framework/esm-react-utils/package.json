@@ -8,8 +8,8 @@
   "source": true,
   "scripts": {
     "test": "jest --passWithNoTests --color",
-    "build": "node init && webpack --mode=production",
-    "build:development": "node init && webpack --mode development",
+    "build": "webpack --mode=production",
+    "build:development": "webpack --mode development",
     "analyze": "webpack --mode=production --env analyze=true",
     "lint": "eslint src"
   },

@@ -9,8 +9,8 @@
   },
   "scripts": {
     "test": "jest --passWithNoTests --color",
-    "build": "node init && tsc",
-    "build:development": "node init && tsc",
+    "build": "tsc",
+    "build:development": "tsc",
     "lint": "eslint src --ext ts,tsx"
   },
   "repository": {
